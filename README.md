@@ -43,16 +43,17 @@ data-science-portfolio/
 ├── reports/
 │
 ├── src/
-│   ├── data_loader.py
-│   ├── data_cleaning.py
 │   ├── data_analysis.py
+│   ├── data_cleaning.py
+│   ├── data_loader.py
 │   ├── data_visualization.py
-│   │── main.py
-│   │── test_setup.py
+│   ├── main.py
+│   └── test_setup.py
+│
 ├── visuals/
 ├── .gitignore
-├── requirements.txt
-└── README.md
+├── README.md
+└── requirements.txt
 
 ## Current Analysis
 
