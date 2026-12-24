@@ -32,7 +32,7 @@ Insight360 aims to:
 - Jupiter Notebook
 
 ## Project Structure
-
+```
 data-science-portfolio/
 │
 ├── data/
