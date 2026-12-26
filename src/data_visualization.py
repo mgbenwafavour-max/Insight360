@@ -25,6 +25,7 @@ def visualization_revenue(df):
 
 
     plt.tight_layout()
+    plt.savefig("visuals/revenue_chart.png")
     plt.show()
 
 def visualization_employees_vs_revenue(df):
