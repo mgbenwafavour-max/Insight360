@@ -17,14 +17,33 @@ def main():
 
     # Analyse the dataset
     results = analyze_data(df)
+
+    print("\n" + "=" * 50)
+    print("           INSIGHT360")
+    print("      BUSINESS PERFORMANCE REPORT")
+    print("=" * 50)
+
+    for metric, value in results.items():
+
+        if metric == "Revenue Per Employee":
+            print(f"\n{metric}:")
+            print("-" * 30)
+
+            for company, revenue, in value.items():
+                print(f"{company:<15} {revenue:,.2f}")
+
+        elif isinstance(value, (int, float)):
+            print(f"{metric:<25} {value:,.2f}")
+
+        else:
+            print(f"{metric:<25} {value}")
+
+    print("=" * 50)                    
+          
+    
     # Create visualizations
-    print(df.columns.tolist())
     visualization_revenue(df)
     visualization_employees_vs_revenue(df)
-
-
-    print("\nDATA ANALYSIS RESULTS")
-    print(results)
 
 if __name__ == "__main__":
     main()
